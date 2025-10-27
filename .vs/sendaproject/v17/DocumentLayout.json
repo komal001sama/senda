@@ -1,0 +1,371 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\komal\\source\\repos\\sendaproject\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{AA130BA5-66BD-4C70-B696-64E2192DDE63}|sendaproject\\sendaproject.pyproj|C:\\Users\\komal\\source\\repos\\sendaproject\\sendaproject\\agents\\it_agent.py||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{AA130BA5-66BD-4C70-B696-64E2192DDE63}|sendaproject\\sendaproject.pyproj|solutionrelative:sendaproject\\agents\\it_agent.py||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AA130BA5-66BD-4C70-B696-64E2192DDE63}|sendaproject\\sendaproject.pyproj|C:\\Users\\komal\\source\\repos\\sendaproject\\sendaproject\\research_engine\\vector_store.py||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{AA130BA5-66BD-4C70-B696-64E2192DDE63}|sendaproject\\sendaproject.pyproj|solutionrelative:sendaproject\\research_engine\\vector_store.py||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AA130BA5-66BD-4C70-B696-64E2192DDE63}|sendaproject\\sendaproject.pyproj|C:\\Users\\komal\\source\\repos\\sendaproject\\sendaproject\\research_engine\\research_graph.py||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{AA130BA5-66BD-4C70-B696-64E2192DDE63}|sendaproject\\sendaproject.pyproj|solutionrelative:sendaproject\\research_engine\\research_graph.py||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AA130BA5-66BD-4C70-B696-64E2192DDE63}|sendaproject\\sendaproject.pyproj|C:\\Users\\komal\\source\\repos\\sendaproject\\sendaproject\\tools\\financial_data.py||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{AA130BA5-66BD-4C70-B696-64E2192DDE63}|sendaproject\\sendaproject.pyproj|solutionrelative:sendaproject\\tools\\financial_data.py||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AA130BA5-66BD-4C70-B696-64E2192DDE63}|sendaproject\\sendaproject.pyproj|C:\\Users\\komal\\source\\repos\\sendaproject\\sendaproject\\research_engine\\synthesis.py||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{AA130BA5-66BD-4C70-B696-64E2192DDE63}|sendaproject\\sendaproject.pyproj|solutionrelative:sendaproject\\research_engine\\synthesis.py||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AA130BA5-66BD-4C70-B696-64E2192DDE63}|sendaproject\\sendaproject.pyproj|C:\\Users\\komal\\source\\repos\\sendaproject\\sendaproject\\main.py||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{AA130BA5-66BD-4C70-B696-64E2192DDE63}|sendaproject\\sendaproject.pyproj|solutionrelative:sendaproject\\main.py||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AA130BA5-66BD-4C70-B696-64E2192DDE63}|sendaproject\\sendaproject.pyproj|C:\\Users\\komal\\source\\repos\\sendaproject\\sendaproject\\server.py||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{AA130BA5-66BD-4C70-B696-64E2192DDE63}|sendaproject\\sendaproject.pyproj|solutionrelative:sendaproject\\server.py||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AA130BA5-66BD-4C70-B696-64E2192DDE63}|sendaproject\\sendaproject.pyproj|C:\\Users\\komal\\source\\repos\\sendaproject\\sendaproject\\my_llm.py||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{AA130BA5-66BD-4C70-B696-64E2192DDE63}|sendaproject\\sendaproject.pyproj|solutionrelative:sendaproject\\my_llm.py||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AA130BA5-66BD-4C70-B696-64E2192DDE63}|sendaproject\\sendaproject.pyproj|C:\\Users\\komal\\source\\repos\\sendaproject\\sendaproject\\config.py||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{AA130BA5-66BD-4C70-B696-64E2192DDE63}|sendaproject\\sendaproject.pyproj|solutionrelative:sendaproject\\config.py||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AA130BA5-66BD-4C70-B696-64E2192DDE63}|sendaproject\\sendaproject.pyproj|C:\\Users\\komal\\source\\repos\\sendaproject\\sendaproject\\utils\\sector_classifier.py||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{AA130BA5-66BD-4C70-B696-64E2192DDE63}|sendaproject\\sendaproject.pyproj|solutionrelative:sendaproject\\utils\\sector_classifier.py||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AA130BA5-66BD-4C70-B696-64E2192DDE63}|sendaproject\\sendaproject.pyproj|C:\\Users\\komal\\source\\repos\\sendaproject\\sendaproject\\utils\\llm_client.py||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{AA130BA5-66BD-4C70-B696-64E2192DDE63}|sendaproject\\sendaproject.pyproj|solutionrelative:sendaproject\\utils\\llm_client.py||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AA130BA5-66BD-4C70-B696-64E2192DDE63}|sendaproject\\sendaproject.pyproj|C:\\Users\\komal\\source\\repos\\sendaproject\\sendaproject\\utils\\__init__.py||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{AA130BA5-66BD-4C70-B696-64E2192DDE63}|sendaproject\\sendaproject.pyproj|solutionrelative:sendaproject\\utils\\__init__.py||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AA130BA5-66BD-4C70-B696-64E2192DDE63}|sendaproject\\sendaproject.pyproj|C:\\Users\\komal\\source\\repos\\sendaproject\\sendaproject\\tools\\document_loader.py||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{AA130BA5-66BD-4C70-B696-64E2192DDE63}|sendaproject\\sendaproject.pyproj|solutionrelative:sendaproject\\tools\\document_loader.py||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AA130BA5-66BD-4C70-B696-64E2192DDE63}|sendaproject\\sendaproject.pyproj|C:\\Users\\komal\\source\\repos\\sendaproject\\sendaproject\\tools\\__init__.py||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{AA130BA5-66BD-4C70-B696-64E2192DDE63}|sendaproject\\sendaproject.pyproj|solutionrelative:sendaproject\\tools\\__init__.py||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AA130BA5-66BD-4C70-B696-64E2192DDE63}|sendaproject\\sendaproject.pyproj|C:\\Users\\komal\\source\\repos\\sendaproject\\sendaproject\\tools\\web_search.py||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{AA130BA5-66BD-4C70-B696-64E2192DDE63}|sendaproject\\sendaproject.pyproj|solutionrelative:sendaproject\\tools\\web_search.py||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AA130BA5-66BD-4C70-B696-64E2192DDE63}|sendaproject\\sendaproject.pyproj|C:\\Users\\komal\\source\\repos\\sendaproject\\sendaproject\\tools\\sec_filings.py||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{AA130BA5-66BD-4C70-B696-64E2192DDE63}|sendaproject\\sendaproject.pyproj|solutionrelative:sendaproject\\tools\\sec_filings.py||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AA130BA5-66BD-4C70-B696-64E2192DDE63}|sendaproject\\sendaproject.pyproj|C:\\Users\\komal\\source\\repos\\sendaproject\\sendaproject\\research_engine\\research_planner.py||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{AA130BA5-66BD-4C70-B696-64E2192DDE63}|sendaproject\\sendaproject.pyproj|solutionrelative:sendaproject\\research_engine\\research_planner.py||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AA130BA5-66BD-4C70-B696-64E2192DDE63}|sendaproject\\sendaproject.pyproj|C:\\Users\\komal\\source\\repos\\sendaproject\\sendaproject\\research_engine\\__init__.py||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{AA130BA5-66BD-4C70-B696-64E2192DDE63}|sendaproject\\sendaproject.pyproj|solutionrelative:sendaproject\\research_engine\\__init__.py||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AA130BA5-66BD-4C70-B696-64E2192DDE63}|sendaproject\\sendaproject.pyproj|C:\\Users\\komal\\source\\repos\\sendaproject\\sendaproject\\agents\\pharma_agent.py||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{AA130BA5-66BD-4C70-B696-64E2192DDE63}|sendaproject\\sendaproject.pyproj|solutionrelative:sendaproject\\agents\\pharma_agent.py||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AA130BA5-66BD-4C70-B696-64E2192DDE63}|sendaproject\\sendaproject.pyproj|C:\\Users\\komal\\source\\repos\\sendaproject\\sendaproject\\agents\\base_agent.py||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{AA130BA5-66BD-4C70-B696-64E2192DDE63}|sendaproject\\sendaproject.pyproj|solutionrelative:sendaproject\\agents\\base_agent.py||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AA130BA5-66BD-4C70-B696-64E2192DDE63}|sendaproject\\sendaproject.pyproj|C:\\Users\\komal\\source\\repos\\sendaproject\\sendaproject\\agents\\__init__.py||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{AA130BA5-66BD-4C70-B696-64E2192DDE63}|sendaproject\\sendaproject.pyproj|solutionrelative:sendaproject\\agents\\__init__.py||{8B382828-6202-11D1-8870-0000F87579D2}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 261,
+          "SelectedChildIndex": 21,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1:0:{e8b06f52-6d01-11d2-aa7d-00c04f990343}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "research_graph.py",
+              "DocumentMoniker": "C:\\Users\\komal\\source\\repos\\sendaproject\\sendaproject\\research_engine\\research_graph.py",
+              "RelativeDocumentMoniker": "sendaproject\\research_engine\\research_graph.py",
+              "ToolTip": "C:\\Users\\komal\\source\\repos\\sendaproject\\sendaproject\\research_engine\\research_graph.py",
+              "RelativeToolTip": "sendaproject\\research_engine\\research_graph.py",
+              "ViewState": "AgIAAI8AAAAA5szMzMwHwFkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.002457|",
+              "WhenOpened": "2025-10-24T09:14:16.429Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "main.py",
+              "DocumentMoniker": "C:\\Users\\komal\\source\\repos\\sendaproject\\sendaproject\\main.py",
+              "RelativeDocumentMoniker": "sendaproject\\main.py",
+              "ToolTip": "C:\\Users\\komal\\source\\repos\\sendaproject\\sendaproject\\main.py",
+              "RelativeToolTip": "sendaproject\\main.py",
+              "ViewState": "AgIAADIAAACANDMzMzMbwEAAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.002457|",
+              "WhenOpened": "2025-10-24T08:28:13.687Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "synthesis.py",
+              "DocumentMoniker": "C:\\Users\\komal\\source\\repos\\sendaproject\\sendaproject\\research_engine\\synthesis.py",
+              "RelativeDocumentMoniker": "sendaproject\\research_engine\\synthesis.py",
+              "ToolTip": "C:\\Users\\komal\\source\\repos\\sendaproject\\sendaproject\\research_engine\\synthesis.py",
+              "RelativeToolTip": "sendaproject\\research_engine\\synthesis.py",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.002457|",
+              "WhenOpened": "2025-10-24T09:15:49.636Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "financial_data.py",
+              "DocumentMoniker": "C:\\Users\\komal\\source\\repos\\sendaproject\\sendaproject\\tools\\financial_data.py",
+              "RelativeDocumentMoniker": "sendaproject\\tools\\financial_data.py",
+              "ToolTip": "C:\\Users\\komal\\source\\repos\\sendaproject\\sendaproject\\tools\\financial_data.py",
+              "RelativeToolTip": "sendaproject\\tools\\financial_data.py",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.002457|",
+              "WhenOpened": "2025-10-24T09:18:08.857Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "document_loader.py",
+              "DocumentMoniker": "C:\\Users\\komal\\source\\repos\\sendaproject\\sendaproject\\tools\\document_loader.py",
+              "RelativeDocumentMoniker": "sendaproject\\tools\\document_loader.py",
+              "ToolTip": "C:\\Users\\komal\\source\\repos\\sendaproject\\sendaproject\\tools\\document_loader.py",
+              "RelativeToolTip": "sendaproject\\tools\\document_loader.py",
+              "ViewState": "AgIAABwAAAAAMzMzMzMLwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.002457|",
+              "WhenOpened": "2025-10-24T09:19:01.745Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "sec_filings.py",
+              "DocumentMoniker": "C:\\Users\\komal\\source\\repos\\sendaproject\\sendaproject\\tools\\sec_filings.py",
+              "RelativeDocumentMoniker": "sendaproject\\tools\\sec_filings.py",
+              "ToolTip": "C:\\Users\\komal\\source\\repos\\sendaproject\\sendaproject\\tools\\sec_filings.py",
+              "RelativeToolTip": "sendaproject\\tools\\sec_filings.py",
+              "ViewState": "AgIAAAwAAAAANDMzMzMLwAUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.002457|",
+              "WhenOpened": "2025-10-24T09:18:34.178Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "web_search.py",
+              "DocumentMoniker": "C:\\Users\\komal\\source\\repos\\sendaproject\\sendaproject\\tools\\web_search.py",
+              "RelativeDocumentMoniker": "sendaproject\\tools\\web_search.py",
+              "ToolTip": "C:\\Users\\komal\\source\\repos\\sendaproject\\sendaproject\\tools\\web_search.py",
+              "RelativeToolTip": "sendaproject\\tools\\web_search.py",
+              "ViewState": "AgIAABwAAAAAAAAAAAAAABMAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.002457|",
+              "WhenOpened": "2025-10-24T09:17:32.628Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "llm_client.py",
+              "DocumentMoniker": "C:\\Users\\komal\\source\\repos\\sendaproject\\sendaproject\\utils\\llm_client.py",
+              "RelativeDocumentMoniker": "sendaproject\\utils\\llm_client.py",
+              "ToolTip": "C:\\Users\\komal\\source\\repos\\sendaproject\\sendaproject\\utils\\llm_client.py",
+              "RelativeToolTip": "sendaproject\\utils\\llm_client.py",
+              "ViewState": "AgIAAB0AAAAAAAAAAAAAAB0AAAA+AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.002457|",
+              "WhenOpened": "2025-10-24T09:04:33.998Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "my_llm.py",
+              "DocumentMoniker": "C:\\Users\\komal\\source\\repos\\sendaproject\\sendaproject\\my_llm.py",
+              "RelativeDocumentMoniker": "sendaproject\\my_llm.py",
+              "ToolTip": "C:\\Users\\komal\\source\\repos\\sendaproject\\sendaproject\\my_llm.py",
+              "RelativeToolTip": "sendaproject\\my_llm.py",
+              "ViewState": "AgIAACgAAADAMjMzMzMbwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.002457|",
+              "WhenOpened": "2025-10-24T07:39:51.705Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "research_planner.py",
+              "DocumentMoniker": "C:\\Users\\komal\\source\\repos\\sendaproject\\sendaproject\\research_engine\\research_planner.py",
+              "RelativeDocumentMoniker": "sendaproject\\research_engine\\research_planner.py",
+              "ToolTip": "C:\\Users\\komal\\source\\repos\\sendaproject\\sendaproject\\research_engine\\research_planner.py",
+              "RelativeToolTip": "sendaproject\\research_engine\\research_planner.py",
+              "ViewState": "AgIAAIEAAAAAAAAAAABwvRwAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.002457|",
+              "WhenOpened": "2025-10-24T09:06:09.395Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "server.py",
+              "DocumentMoniker": "C:\\Users\\komal\\source\\repos\\sendaproject\\sendaproject\\server.py",
+              "RelativeDocumentMoniker": "sendaproject\\server.py",
+              "ToolTip": "C:\\Users\\komal\\source\\repos\\sendaproject\\sendaproject\\server.py",
+              "RelativeToolTip": "sendaproject\\server.py",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAABBAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.002457|",
+              "WhenOpened": "2025-10-25T11:25:27.189Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "sector_classifier.py",
+              "DocumentMoniker": "C:\\Users\\komal\\source\\repos\\sendaproject\\sendaproject\\utils\\sector_classifier.py",
+              "RelativeDocumentMoniker": "sendaproject\\utils\\sector_classifier.py",
+              "ToolTip": "C:\\Users\\komal\\source\\repos\\sendaproject\\sendaproject\\utils\\sector_classifier.py",
+              "RelativeToolTip": "sendaproject\\utils\\sector_classifier.py",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.002457|",
+              "WhenOpened": "2025-10-26T13:27:38.395Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "base_agent.py",
+              "DocumentMoniker": "C:\\Users\\komal\\source\\repos\\sendaproject\\sendaproject\\agents\\base_agent.py",
+              "RelativeDocumentMoniker": "sendaproject\\agents\\base_agent.py",
+              "ToolTip": "C:\\Users\\komal\\source\\repos\\sendaproject\\sendaproject\\agents\\base_agent.py",
+              "RelativeToolTip": "sendaproject\\agents\\base_agent.py",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.002457|",
+              "WhenOpened": "2025-10-26T13:27:50.879Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "__init__.py (agents)",
+              "DocumentMoniker": "C:\\Users\\komal\\source\\repos\\sendaproject\\sendaproject\\agents\\__init__.py",
+              "RelativeDocumentMoniker": "sendaproject\\agents\\__init__.py",
+              "ToolTip": "C:\\Users\\komal\\source\\repos\\sendaproject\\sendaproject\\agents\\__init__.py",
+              "RelativeToolTip": "sendaproject\\agents\\__init__.py",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.002457|",
+              "WhenOpened": "2025-10-26T13:27:50.082Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "pharma_agent.py",
+              "DocumentMoniker": "C:\\Users\\komal\\source\\repos\\sendaproject\\sendaproject\\agents\\pharma_agent.py",
+              "RelativeDocumentMoniker": "sendaproject\\agents\\pharma_agent.py",
+              "ToolTip": "C:\\Users\\komal\\source\\repos\\sendaproject\\sendaproject\\agents\\pharma_agent.py",
+              "RelativeToolTip": "sendaproject\\agents\\pharma_agent.py",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.002457|",
+              "WhenOpened": "2025-10-26T13:28:11.426Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "__init__.py (research_engine)",
+              "DocumentMoniker": "C:\\Users\\komal\\source\\repos\\sendaproject\\sendaproject\\research_engine\\__init__.py",
+              "RelativeDocumentMoniker": "sendaproject\\research_engine\\__init__.py",
+              "ToolTip": "C:\\Users\\komal\\source\\repos\\sendaproject\\sendaproject\\research_engine\\__init__.py",
+              "RelativeToolTip": "sendaproject\\research_engine\\__init__.py",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.002457|",
+              "WhenOpened": "2025-10-26T13:28:18.192Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "__init__.py (tools)",
+              "DocumentMoniker": "C:\\Users\\komal\\source\\repos\\sendaproject\\sendaproject\\tools\\__init__.py",
+              "RelativeDocumentMoniker": "sendaproject\\tools\\__init__.py",
+              "ToolTip": "C:\\Users\\komal\\source\\repos\\sendaproject\\sendaproject\\tools\\__init__.py",
+              "RelativeToolTip": "sendaproject\\tools\\__init__.py",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.002457|",
+              "WhenOpened": "2025-10-26T13:29:54.38Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "__init__.py (utils)",
+              "DocumentMoniker": "C:\\Users\\komal\\source\\repos\\sendaproject\\sendaproject\\utils\\__init__.py",
+              "RelativeDocumentMoniker": "sendaproject\\utils\\__init__.py",
+              "ToolTip": "C:\\Users\\komal\\source\\repos\\sendaproject\\sendaproject\\utils\\__init__.py",
+              "RelativeToolTip": "sendaproject\\utils\\__init__.py",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.002457|",
+              "WhenOpened": "2025-10-26T13:30:55.52Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "config.py",
+              "DocumentMoniker": "C:\\Users\\komal\\source\\repos\\sendaproject\\sendaproject\\config.py",
+              "RelativeDocumentMoniker": "sendaproject\\config.py",
+              "ToolTip": "C:\\Users\\komal\\source\\repos\\sendaproject\\sendaproject\\config.py",
+              "RelativeToolTip": "sendaproject\\config.py",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.002457|",
+              "WhenOpened": "2025-10-26T13:32:44.174Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "it_agent.py",
+              "DocumentMoniker": "C:\\Users\\komal\\source\\repos\\sendaproject\\sendaproject\\agents\\it_agent.py",
+              "RelativeDocumentMoniker": "sendaproject\\agents\\it_agent.py",
+              "ToolTip": "C:\\Users\\komal\\source\\repos\\sendaproject\\sendaproject\\agents\\it_agent.py",
+              "RelativeToolTip": "sendaproject\\agents\\it_agent.py",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.002457|",
+              "WhenOpened": "2025-10-24T09:12:37.147Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "vector_store.py",
+              "DocumentMoniker": "C:\\Users\\komal\\source\\repos\\sendaproject\\sendaproject\\research_engine\\vector_store.py",
+              "RelativeDocumentMoniker": "sendaproject\\research_engine\\vector_store.py",
+              "ToolTip": "C:\\Users\\komal\\source\\repos\\sendaproject\\sendaproject\\research_engine\\vector_store.py",
+              "RelativeToolTip": "sendaproject\\research_engine\\vector_store.py",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.002457|",
+              "WhenOpened": "2025-10-27T05:11:13.09Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
